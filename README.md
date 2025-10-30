@@ -1,1 +1,1 @@
-# exercicios-logica-java
+# exercicios-vazios
